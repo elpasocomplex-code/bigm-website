@@ -70,6 +70,39 @@ a{color:inherit;text-decoration:none}
 .back-link{display:inline-block;margin-bottom:20px;color:#0a7a3d;font-weight:700;font-size:14px}
 .back-link:hover{text-decoration:underline}
 
+/* RULES / TERMS */
+.rules-box{background:#f7f9f8;border-radius:12px;padding:30px 26px;margin:30px 0;border:1px solid #e0e8e3}
+.rules-box h3{font-size:20px;font-weight:900;color:#0a7a3d;margin:0 0 20px;letter-spacing:0.2px}
+.rule-item{margin-bottom:22px;padding-bottom:22px;border-bottom:1px solid #e0e8e3}
+.rule-item:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.rule-item h4{font-size:15.5px;font-weight:800;color:#111;margin-bottom:8px;line-height:1.4}
+.rule-item p{font-size:15px;line-height:1.75;color:#333;margin-bottom:8px}
+.rule-item ul{margin:8px 0 8px 22px}
+.rule-item ul li{font-size:15px;line-height:1.7;color:#333;margin-bottom:5px}
+.rule-important{background:#fff3e0;border-left:4px solid #e8a400;border-radius:6px;padding:16px 18px;margin-top:24px;font-size:14.5px;color:#664d00;line-height:1.7}
+.rule-important strong{color:#664d00}
+
+/* FORM */
+.loan-form{max-width:640px;margin-top:20px;background:#fff;border-radius:12px;padding:34px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);border:1px solid #e0e8e3}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-size:14px;font-weight:700;color:#111;margin-bottom:6px}
+.form-group label .req{color:#c0392b}
+.form-group input,
+.form-group select,
+.form-group textarea{width:100%;padding:12px 14px;border:1px solid #cfd8d3;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#222;background:#fff;transition:border-color 0.15s,box-shadow 0.15s}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{outline:none;border-color:#0a7a3d;box-shadow:0 0 0 3px rgba(10,122,61,0.12)}
+.form-group textarea{resize:vertical;min-height:80px}
+.form-checkbox{display:flex;align-items:flex-start;gap:10px;background:#f7f9f8;border:1px solid #e0e8e3;border-radius:8px;padding:16px 18px;margin:24px 0 20px}
+.form-checkbox input[type="checkbox"]{width:20px;height:20px;flex-shrink:0;margin-top:2px;accent-color:#0a7a3d;cursor:pointer}
+.form-checkbox label{font-size:14px;color:#333;line-height:1.65;cursor:pointer;margin:0}
+.form-checkbox label strong{color:#0a7a3d}
+.form-privacy{font-size:12.5px;color:#666;line-height:1.6;margin-top:16px;text-align:center}
+.form-status{display:none;margin-top:16px;padding:14px 16px;border-radius:8px;font-size:14.5px;line-height:1.6;text-align:center;font-weight:600}
+.form-status.success{display:block;background:#e8f5ec;color:#065527;border:1px solid #0a7a3d}
+.form-status.error{display:block;background:#fdecea;color:#a83228;border:1px solid #c0392b}
+
 /* FOOTER */
 footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-height:1.7}
 .footer-inner{max-width:1200px;margin:0 auto}
@@ -105,6 +138,8 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
 .cta-box{padding:24px 18px}
 .cta-box h3{font-size:19px}
 .footer-bottom{flex-direction:column;align-items:flex-start}
+.rules-box{padding:24px 18px}
+.loan-form{padding:26px 18px}
 }
 </style>
 </head>
@@ -187,13 +222,159 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
       <strong>Please note:</strong> Submission of an application does not guarantee approval. All applications are assessed individually. A processing fee of 10,000 Frs is charged for the loan application form. This fee covers the cost of reviewing and processing your file.
     </div>
 
-    <div class="cta-box">
-      <h3>Ready to Apply?</h3>
-      <p>Complete the short application form and our team will review your request. We will get back to you with next steps.</p>
-      <a class="btn btn-green" href="https://forms.office.com/r/sgCu0ik2M1" target="_blank" rel="noopener">Loan Application / Enquire</a>
+    <!-- ============================================ -->
+    <!-- LOAN APPLICATION RULES AND CONDITIONS -->
+    <!-- ============================================ -->
+    <h2 id="rules" style="margin-top:50px;">Loan Application Rules and Conditions</h2>
+    <p>Big M Loan Services provides loans to business owners and private individuals. All applicants must read and understand the following conditions before applying.</p>
+
+    <div class="rules-box">
+
+      <div class="rule-item">
+        <h4>1. Valid Identification</h4>
+        <p>Every applicant must possess a valid national identity card or other officially accepted identification document. Applicants without valid identification are automatically disqualified.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>2. Application Processing Fee</h4>
+        <p>A non-refundable application fee of <strong>10,000 FCFA</strong> must be paid before file processing begins. Payment must be made only through the official Mobile Money number or bank account provided in the application form. We do not collect processing fees in cash.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>3. Collateral Requirement</h4>
+        <p>Every loan must be secured with collateral. The collateral must have a minimum estimated value of three times the amount requested.</p>
+        <p>For loans of <strong>500,000 FCFA and above</strong>, landed property or house documents are required as collateral.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>4. Surety Requirement</h4>
+        <p>Every applicant must provide a surety (guarantor) and submit their valid telephone contact. Applicants should ensure that their sureties are aware that they are being presented as guarantors. Big M Loan Services reserves the right to contact and verify information with the surety without necessarily notifying the applicant beforehand.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>5. Proof of Income</h4>
+        <p>Applicants must be prepared to provide supporting documents showing their source of income and financial capacity to repay the loan. These documents may be requested during the assessment process.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>6. Loan Duration and Interest</h4>
+        <p>All loans have an initial repayment period of <strong>one month</strong> and attract an interest rate of <strong>10% per month</strong>. Any loan extension will be recalculated based on the applicable loan balance and the agreed extension terms.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>7. Online and Physical Applications</h4>
+        <ul>
+          <li>Loans of <strong>50,000 FCFA and below</strong> can be processed online.</li>
+          <li>Loans above <strong>50,000 FCFA</strong> require a physical meeting with the applicant.</li>
+        </ul>
+      </div>
+
+      <div class="rule-item">
+        <h4>8. Processing Period</h4>
+        <p>Loan application processing may take up to <strong>seven working days</strong>, depending on the number of applications being handled.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>9. Communication and Feedback</h4>
+        <p>Application feedback is generally communicated through the email address provided by the applicant. Direct telephone calls are not our primary means of communication. Applicants should regularly check their email inboxes, including their spam folders.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>10. Default and Collateral Recovery</h4>
+        <p>Failure to repay a loan according to the agreed terms may result in enforcement against the collateral. Big M Loan Services reserves the right to recover the outstanding debt through the sale of pledged collateral, in accordance with the signed loan agreement and applicable laws.</p>
+      </div>
+
+      <div class="rule-item">
+        <h4>11. No Hidden Charges</h4>
+        <p>Apart from the stated 10,000 FCFA application processing fee, applicants are not required to pay any additional advance fees or other charges before loan disbursement. Be cautious of anyone requesting extra payments in the name of Big M Loan Services.</p>
+      </div>
+
+      <div class="rule-important">
+        <strong>IMPORTANT NOTICE:</strong> Payment of the application fee does not guarantee loan approval. Every application is subject to assessment and verification before a decision is made.
+      </div>
+
     </div>
 
-    <h3>Have Questions First?</h3>
+    <!-- ============================================ -->
+    <!-- APPLICATION FORM -->
+    <!-- ============================================ -->
+    <h2 id="apply" style="margin-top:50px;">Apply for a Loan</h2>
+    <p>Complete the form below to submit your loan application. Fields marked <span style="color:#c0392b;font-weight:700;">*</span> are required.</p>
+
+    <form action="https://formspree.io/f/mkjbwdrj" method="POST" class="loan-form" id="loanForm">
+
+      <div class="form-group">
+        <label for="fullname">Full Name <span class="req">*</span></label>
+        <input type="text" id="fullname" name="fullname" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address <span class="req">*</span></label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number <span class="req">*</span></label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+
+      <div class="form-group">
+        <label for="id_number">National ID Number <span class="req">*</span></label>
+        <input type="text" id="id_number" name="id_number" required>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Loan Amount Requested (FCFA) <span class="req">*</span></label>
+        <input type="number" id="amount" name="amount" min="1000" step="1000" required>
+      </div>
+
+      <div class="form-group">
+        <label for="purpose">Purpose of Loan <span class="req">*</span></label>
+        <textarea id="purpose" name="purpose" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="collateral">Collateral Offered (description and estimated value) <span class="req">*</span></label>
+        <textarea id="collateral" name="collateral" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="surety_name">Surety / Guarantor Full Name <span class="req">*</span></label>
+        <input type="text" id="surety_name" name="surety_name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="surety_phone">Surety / Guarantor Phone Number <span class="req">*</span></label>
+        <input type="tel" id="surety_phone" name="surety_phone" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Additional Information</label>
+        <textarea id="message" name="message"></textarea>
+      </div>
+
+      <!-- Mandatory acceptance checkbox -->
+      <div class="form-checkbox">
+        <input type="checkbox" id="accept_terms" name="accept_terms" value="Yes - Accepted" required>
+        <label for="accept_terms">
+          I confirm that I have read, understood and accepted the <strong>Loan Application Rules and Conditions</strong> above. I understand that payment of the application fee does not guarantee loan approval.
+        </label>
+      </div>
+
+      <!-- Hidden fields -->
+      <input type="hidden" name="_subject" value="New Big M Loan Application">
+
+      <button type="submit" class="btn btn-green" style="width:100%;padding:16px;font-size:16px;">Submit Loan Application</button>
+
+      <p class="form-privacy">
+        Your information is used only to process your loan application and is not shared with third parties. We will respond primarily by email.
+      </p>
+
+      <div class="form-status" id="formStatus"></div>
+
+    </form>
+
+    <h3 style="margin-top:50px;">Have Questions First?</h3>
     <p>If you have questions before filling in the form, send us a message on WhatsApp and one of our team will respond.</p>
     <a class="btn btn-outline" href="https://wa.me/237678639128?text=Hello%20Big%20M%20Loan%20Services%2C%20I%20would%20like%20to%20enquire%20about%20loan%20support." target="_blank" rel="noopener">Enquire on WhatsApp</a>
 
@@ -247,6 +428,45 @@ function toggleMenu(){
 function closeMenu(){
   document.getElementById("mobileMenu").classList.remove("open");
 }
+
+/* AJAX form submission — keeps the user on the page and shows inline success message */
+document.getElementById("loanForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var form = this;
+  var status = document.getElementById("formStatus");
+  var btn = form.querySelector("button[type='submit']");
+  var originalText = btn.innerText;
+
+  btn.disabled = true;
+  btn.innerText = "Submitting…";
+  status.className = "form-status";
+  status.innerText = "";
+
+  fetch(form.action, {
+    method: "POST",
+    body: new FormData(form),
+    headers: { "Accept": "application/json" }
+  })
+  .then(function(response){
+    if (response.ok) {
+      status.className = "form-status success";
+      status.innerText = "Thank you — your loan application has been received. We will review it and respond to you primarily by email.";
+      form.reset();
+    } else {
+      return response.json().then(function(data){
+        throw new Error(data.errors ? data.errors.map(function(e){return e.message;}).join(", ") : "Submission failed.");
+      });
+    }
+  })
+  .catch(function(error){
+    status.className = "form-status error";
+    status.innerText = "Sorry, something went wrong: " + error.message + " Please try again or contact us on WhatsApp.";
+  })
+  .finally(function(){
+    btn.disabled = false;
+    btn.innerText = originalText;
+  });
+});
 </script>
 
 </body>
