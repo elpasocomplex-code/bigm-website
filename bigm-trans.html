@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Big M Trans | Transportation and Mobility | Big M Business Group Ltd</title>
-<meta name="description" content="Big M Trans provides transportation-related services in Cameroon, including motorcycle and taxi arrangements under structured payment agreements.">
+<title>Big M Trans | Commercial Motorcycles and Taxis | Big M Business Group Ltd</title>
+<meta name="description" content="Big M Trans provides commercial motorcycles and taxis through balance-and-take ownership plans and daily or weekly payment arrangements in Cameroon.">
 <link rel="icon" href="https://res.cloudinary.com/kqymjysn/image/upload/v1791894780/8c52e3b5-b8da-4155-beb1-f5d59251826a.jpg">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -34,6 +34,61 @@ a{color:inherit;text-decoration:none}
 .page-header h1{font-size:38px;font-weight:900;line-height:1.15;margin-bottom:14px;letter-spacing:0.3px}
 .page-header p{font-size:16px;color:#e8f5ec;max-width:680px;margin:0 auto;line-height:1.7}
 
+/* QUICK NAV CARDS */
+.quick-nav{padding:40px 20px 0;background:#fff}
+.quick-nav-inner{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.q-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:#0a7a3d;
+  border:2px solid #065527;
+  border-radius:12px;
+  padding:30px 14px 24px;
+  cursor:pointer;
+  box-shadow:0 6px 18px rgba(10,122,61,0.22);
+  transition:transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  overflow:hidden;
+  min-height:120px;
+}
+.q-card::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:5px;
+  background:#e8a400;
+  transition:background 0.18s ease;
+}
+.q-card:hover{
+  transform:translateY(-5px);
+  background:#065527;
+  box-shadow:0 12px 28px rgba(10,122,61,0.35);
+}
+.q-card:hover::before{background:#c5a059;}
+.q-card h3{
+  font-size:14px;
+  font-weight:900;
+  color:#fff;
+  text-transform:uppercase;
+  letter-spacing:0.8px;
+  line-height:1.4;
+  margin:0 0 10px;
+  font-family:Arial,Helvetica,sans-serif;
+}
+.q-card::after{
+  content:"→";
+  display:inline-block;
+  font-size:18px;
+  font-weight:900;
+  color:#e8a400;
+  line-height:1;
+  transition:transform 0.18s ease, color 0.18s ease;
+}
+.q-card:hover::after{transform:translateX(5px);color:#fff;}
+
 /* SECTIONS */
 .section{padding:60px 20px}
 .section-inner{max-width:900px;margin:0 auto}
@@ -45,6 +100,33 @@ a{color:inherit;text-decoration:none}
 
 /* IMAGE */
 .feature-image{width:100%;height:auto;border-radius:12px;margin:10px 0 30px;box-shadow:0 6px 24px rgba(0,0,0,0.08)}
+
+/* NOTICE */
+.notice{background:#fff9e8;border-left:4px solid #e8a400;border-radius:8px;padding:18px 20px;margin:30px 0;font-size:14.5px;line-height:1.75;color:#664d00}
+.notice strong{color:#664d00}
+
+/* PLAN CARDS */
+.plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:26px 0 36px}
+.plan-card{background:#fff;border:2px solid #e0e8e3;border-radius:14px;padding:28px 26px;box-shadow:0 4px 16px rgba(0,0,0,0.05);transition:border-color 0.18s,box-shadow 0.18s}
+.plan-card:hover{border-color:#0a7a3d;box-shadow:0 8px 24px rgba(10,122,61,0.12)}
+.plan-tag{display:inline-block;font-size:11px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;background:#e8f5ec;color:#065527;padding:5px 12px;border-radius:20px;margin-bottom:14px}
+.plan-card h3{font-size:20px;font-weight:900;color:#0a7a3d;margin:0 0 12px;line-height:1.3}
+.plan-card p{font-size:14.5px;line-height:1.7;color:#444;margin-bottom:12px}
+.plan-card ul{margin:0 0 12px 20px}
+.plan-card ul li{font-size:14.5px;line-height:1.7;color:#333;margin-bottom:6px}
+.plan-card .highlight{background:#e8f5ec;border-left:3px solid #0a7a3d;padding:12px 14px;border-radius:6px;font-size:14px;color:#065527;font-weight:700;margin-top:14px;line-height:1.6}
+
+/* EXAMPLE TABLE */
+.example-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+.example-table th,.example-table td{padding:12px 14px;text-align:left;border-bottom:1px solid #e0e8e3}
+.example-table th{background:#e8f5ec;color:#065527;font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:0.5px}
+.example-table td:last-child{text-align:right;font-weight:700;color:#0a7a3d}
+.example-table tr:last-child td{border-bottom:none;background:#f7f9f8}
+
+/* PROCESS STEPS */
+.process{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:24px 0 30px;justify-content:center}
+.process-step{background:#0a7a3d;color:#fff;padding:10px 16px;border-radius:20px;font-size:13.5px;font-weight:800;letter-spacing:0.3px}
+.process-arrow{color:#0a7a3d;font-size:20px;font-weight:900}
 
 /* MANAGER SECTION */
 .manager-section{background:#f5f5f5;padding:60px 20px}
@@ -71,6 +153,35 @@ a{color:inherit;text-decoration:none}
 .back-link{display:inline-block;margin-bottom:20px;color:#0a7a3d;font-weight:700;font-size:14px}
 .back-link:hover{text-decoration:underline}
 
+/* FORM */
+.trans-form{max-width:760px;margin-top:20px;background:#fff;border-radius:12px;padding:34px 28px;box-shadow:0 4px 20px rgba(0,0,0,0.06);border:1px solid #e0e8e3}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-size:14px;font-weight:700;color:#111;margin-bottom:6px}
+.form-group label .req{color:#c0392b}
+.form-group input,
+.form-group select,
+.form-group textarea{width:100%;padding:12px 14px;border:1px solid #cfd8d3;border-radius:8px;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#222;background:#fff;transition:border-color 0.15s,box-shadow 0.15s}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{outline:none;border-color:#0a7a3d;box-shadow:0 0 0 3px rgba(10,122,61,0.12)}
+.form-group textarea{resize:vertical;min-height:80px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-fieldset{border:1px solid #e0e8e3;border-radius:10px;padding:22px 20px;margin-bottom:24px;background:#fafdfb}
+.form-fieldset legend{font-size:15px;font-weight:900;color:#0a7a3d;text-transform:uppercase;letter-spacing:0.5px;padding:0 10px}
+.form-checkbox{display:flex;align-items:flex-start;gap:10px;background:#f7f9f8;border:1px solid #e0e8e3;border-radius:8px;padding:16px 18px;margin:24px 0 20px}
+.form-checkbox input[type="checkbox"]{width:20px;height:20px;flex-shrink:0;margin-top:2px;accent-color:#0a7a3d;cursor:pointer}
+.form-checkbox label{font-size:14px;color:#333;line-height:1.65;cursor:pointer;margin:0}
+.form-checkbox label strong{color:#0a7a3d}
+.form-privacy{font-size:12.5px;color:#666;line-height:1.6;margin-top:16px;text-align:center}
+.form-status{display:none;margin-top:16px;padding:14px 16px;border-radius:8px;font-size:14.5px;line-height:1.6;text-align:center;font-weight:600}
+.form-status.success{display:block;background:#e8f5ec;color:#065527;border:1px solid #0a7a3d}
+.form-status.error{display:block;background:#fdecea;color:#a83228;border:1px solid #c0392b}
+
+/* ASK BOX */
+.ask-box{background:#e8f5ec;border-left:5px solid #0a7a3d;border-radius:10px;padding:30px 26px;margin:30px 0}
+.ask-box h3{color:#0a7a3d;font-size:22px;font-weight:900;margin-bottom:10px}
+.ask-box p{font-size:15px;color:#333;margin-bottom:20px;line-height:1.7}
+
 /* FOOTER */
 footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-height:1.7}
 .footer-inner{max-width:1200px;margin:0 auto}
@@ -87,12 +198,17 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
 .footer-bottom a:hover{color:#fff}
 
 /* MOBILE */
+@media (max-width:1000px){
+.quick-nav-inner{grid-template-columns:repeat(3,1fr)}
+}
 @media (max-width:900px){
 .footer-grid{grid-template-columns:1fr;gap:30px}
 .menu-items{display:none}
 .menu-toggle{display:block}
 .manager-card{grid-template-columns:1fr}
 .manager-photo{min-height:280px;aspect-ratio:4/3;height:auto}
+.plan-grid{grid-template-columns:1fr}
+.form-row{grid-template-columns:1fr}
 }
 @media (max-width:640px){
 .topnav-inner{padding:12px 16px}
@@ -110,6 +226,11 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
 .manager-bio{font-size:15px}
 .cta-box{padding:22px 18px}
 .footer-bottom{flex-direction:column;align-items:flex-start}
+.trans-form{padding:26px 18px}
+.form-fieldset{padding:18px 14px}
+.quick-nav-inner{grid-template-columns:1fr}
+.q-card{padding:24px 12px 20px;min-height:90px;}
+.q-card h3{font-size:14px;}
 }
 </style>
 </head>
@@ -146,8 +267,29 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
 <header class="page-header">
   <div class="sector">Transportation and Mobility</div>
   <h1>Big M Trans</h1>
-  <p>Transportation-related services including motorcycle and taxi arrangements under structured payment agreements.</p>
+  <p>Commercial motorcycles and taxis through balance-and-take ownership plans and daily or weekly payment arrangements.</p>
 </header>
+
+<!-- QUICK NAVIGATION CARDS -->
+<div class="quick-nav">
+  <div class="quick-nav-inner">
+    <a href="#terms" class="q-card">
+      <h3>Read the Terms</h3>
+    </a>
+    <a href="#bike" class="q-card">
+      <h3>Request for a Bike</h3>
+    </a>
+    <a href="#taxi" class="q-card">
+      <h3>Request for a Taxi</h3>
+    </a>
+    <a href="#ask" class="q-card">
+      <h3>Ask a Question</h3>
+    </a>
+    <a href="#how" class="q-card">
+      <h3>How It Works</h3>
+    </a>
+  </div>
+</div>
 
 <section class="section">
   <div class="section-inner">
@@ -156,29 +298,357 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
 
     <img class="feature-image" src="https://placehold.co/900x450/0a7a3d/ffffff?text=Big+M+Trans" alt="Big M Trans">
 
-    <h2>Practical Transportation Solutions</h2>
-    <p>Big M Trans serves individuals who need a reliable way to own and operate a motorcycle or taxi under a clear, structured payment arrangement. Instead of the usual barriers to entry, we offer an organised path that helps hardworking people start earning and gradually take ownership of their vehicle.</p>
+    <h2>Commercial Motorcycles and Taxi Ownership Solutions</h2>
+    <p>Big M Trans is a subsidiary of Big M Business Group Ltd. We provide individuals with access to commercial motorcycles and taxis through flexible daily or weekly payment arrangements.</p>
 
-    <h3>What We Offer</h3>
-    <ul>
-      <li>Motorcycle arrangements under structured payment agreements</li>
-      <li>Taxi arrangements under structured payment agreements</li>
-      <li>Clear terms, agreed upfront, written down and honoured</li>
-      <li>Support for riders and drivers to get started and stay on the road</li>
-    </ul>
+    <p>Our business operates on a customer-application basis. We do not purchase and keep vehicles in stock waiting for buyers. Instead, interested customers apply for a motorcycle or taxi, and we assess their applications to determine whether they meet our requirements. Once an application is approved, Big M Trans purchases the requested vehicle and makes it available to the successful applicant.</p>
 
-    <h3>Who This Is For</h3>
-    <p>If you are serious about building a livelihood in transportation but do not have the full capital available upfront, Big M Trans provides a practical route. Our structured arrangements help you get moving and grow steadily.</p>
+    <!-- ============================================ -->
+    <!-- HOW IT WORKS -->
+    <!-- ============================================ -->
+    <h2 id="how" style="margin-top:50px;">How It Works</h2>
 
-    <div class="cta-box">
-      <h3>Ready to Apply?</h3>
-      <p>Complete the short application form and our team will review your request. We will get back to you with next steps.</p>
-      <a class="btn btn-green" href="https://forms.office.com/r/JPFgpZJjFZ" target="_blank" rel="noopener">Apply / Get Started</a>
+    <div class="process">
+      <span class="process-step">Apply</span>
+      <span class="process-arrow">→</span>
+      <span class="process-step">Assessment</span>
+      <span class="process-arrow">→</span>
+      <span class="process-step">Approval</span>
+      <span class="process-arrow">→</span>
+      <span class="process-step">Vehicle Purchase</span>
+      <span class="process-arrow">→</span>
+      <span class="process-step">Vehicle Collection</span>
+      <span class="process-arrow">→</span>
+      <span class="process-step">Daily / Weekly Payments</span>
     </div>
 
-    <h3>Prefer to Talk First?</h3>
-    <p>If you have questions before filling in the form, send us a message on WhatsApp and one of our team will respond.</p>
-    <a class="btn btn-outline" href="https://wa.me/237678639128?text=Hello%20Big%20M%20Trans%2C%20I%20would%20like%20to%20enquire%20about%20your%20transportation%20arrangements." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    <p>Every applicant must first satisfy our requirements before Big M Trans proceeds with the purchase of a vehicle. We operate two payment arrangements — choose the one that suits your goal.</p>
+
+    <!-- ============================================ -->
+    <!-- TERMS / PAYMENT ARRANGEMENTS -->
+    <!-- ============================================ -->
+    <h2 id="terms" style="margin-top:50px;">Read the Terms — Two Payment Arrangements</h2>
+
+    <div class="plan-grid">
+
+      <!-- PLAN 1 -->
+      <div class="plan-card">
+        <span class="plan-tag">Ownership Plan</span>
+        <h3>1. Balance-and-Take</h3>
+        <p>Designed for individuals who want to <strong>own</strong> the motorcycle or taxi they operate.</p>
+        <ul>
+          <li>You apply for a motorcycle or taxi.</li>
+          <li>Big M Trans assesses your application and determines whether you meet the requirements.</li>
+          <li>Once approved, we purchase the agreed vehicle for you.</li>
+          <li>You take possession and begin daily or weekly payments.</li>
+          <li>To acquire ownership, you pay the <strong>full purchase cost of the vehicle plus an additional 70%</strong> of its purchase cost.</li>
+          <li>Once the total agreed amount is paid, you become the owner.</li>
+        </ul>
+
+        <div class="highlight">Example: If Big M Trans purchases a motorcycle for 100,000 FCFA, you pay a total of 170,000 FCFA through agreed instalments to become the owner.</div>
+
+        <table class="example-table">
+          <thead>
+            <tr><th>Description</th><th>Amount</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Original purchase cost</td><td>100,000 FCFA</td></tr>
+            <tr><td>Additional 70%</td><td>70,000 FCFA</td></tr>
+            <tr><td>Total payment for ownership</td><td>170,000 FCFA</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PLAN 2 -->
+      <div class="plan-card">
+        <span class="plan-tag">Non-Ownership Plan</span>
+        <h3>2. Daily or Weekly Payment</h3>
+        <p>Designed for individuals who want to <strong>operate</strong> a commercial motorcycle or taxi without necessarily owning it.</p>
+        <ul>
+          <li>You apply for a motorcycle or taxi.</li>
+          <li>Big M Trans reviews your application.</li>
+          <li>Once approved, we purchase the agreed vehicle and give it to you for commercial use.</li>
+          <li>You make daily or weekly payments based on the agreed plan.</li>
+          <li>The vehicle remains the property of Big M Trans.</li>
+          <li>Under this arrangement, you pay for the use of the vehicle and do not acquire ownership through the payments.</li>
+        </ul>
+
+        <div class="highlight">This plan is ideal if you want to start earning quickly without committing to full ownership.</div>
+      </div>
+
+    </div>
+
+    <div class="notice">
+      <strong>Important:</strong> A non-refundable application processing fee of <strong>10,000 FCFA</strong> applies to every application. Payment must be made strictly via MTN MoMo or bank transfer — we do not accept cash. Payment of this fee does not guarantee approval. Every application is assessed individually.
+    </div>
+
+    <!-- ============================================ -->
+    <!-- APPLICATION FORM -->
+    <!-- ============================================ -->
+    <h2 id="apply" style="margin-top:50px;">Apply for a Bike or Taxi</h2>
+    <p>Complete the form below to submit your application. Fields marked <span style="color:#c0392b;font-weight:700;">*</span> are required. Please have your ID, guarantor details and collateral information ready before you start.</p>
+
+    <form action="https://formspree.io/f/mnpvqzvw" method="POST" class="trans-form" id="transForm">
+
+      <!-- SECTION A: PERSONAL INFORMATION -->
+      <fieldset class="form-fieldset">
+        <legend>A. Personal Information</legend>
+
+        <div class="form-group">
+          <label for="fullname">Full Name <span class="req">*</span></label>
+          <input type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dob">Date of Birth <span class="req">*</span></label>
+            <input type="date" id="dob" name="dob" required>
+          </div>
+          <div class="form-group">
+            <label for="pob">Place of Birth <span class="req">*</span></label>
+            <input type="text" id="pob" name="pob" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="id_number">National ID Number <span class="req">*</span></label>
+          <input type="text" id="id_number" name="id_number" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Home Address / Quarter <span class="req">*</span></label>
+          <textarea id="address" name="address" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="town">Town / City <span class="req">*</span></label>
+            <input type="text" id="town" name="town" required>
+          </div>
+          <div class="form-group">
+            <label for="region">Region <span class="req">*</span></label>
+            <input type="text" id="region" name="region" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="employment_status">Employment Status <span class="req">*</span></label>
+          <select id="employment_status" name="employment_status" required>
+            <option value="">-- Select --</option>
+            <option value="Employed (public sector)">Employed (public sector)</option>
+            <option value="Employed (private sector)">Employed (private sector)</option>
+            <option value="Self-employed / Business owner">Self-employed / Business owner</option>
+            <option value="Farmer">Farmer</option>
+            <option value="Student">Student</option>
+            <option value="Unemployed">Unemployed</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="occupation">Occupation / What do you do?</label>
+          <input type="text" id="occupation" name="occupation" placeholder="e.g. Trader, Teacher, Mechanic">
+        </div>
+      </fieldset>
+
+      <!-- SECTION B: VEHICLE INFORMATION -->
+      <fieldset class="form-fieldset">
+        <legend>B. Vehicle Information</legend>
+
+        <div class="form-group">
+          <label for="vehicle_type">What do you want from us? <span class="req">*</span></label>
+          <select id="vehicle_type" name="vehicle_type" required>
+            <option value="">-- Select --</option>
+            <option value="Commercial motorcycle (bike)">Commercial motorcycle (bike)</option>
+            <option value="Taxi">Taxi</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="vehicle_mark">What mark / brand do you prefer? <span class="req">*</span></label>
+          <input type="text" id="vehicle_mark" name="vehicle_mark" placeholder="e.g. Bajaj Boxer, TVS, Toyota Corolla" required>
+        </div>
+
+        <div class="form-group">
+          <label for="vehicle_benefit">How will this bike or taxi benefit you or your business? <span class="req">*</span></label>
+          <textarea id="vehicle_benefit" name="vehicle_benefit" required placeholder="Tell us how you plan to use it and how it will improve your income or business"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="experience">Do you have previous experience riding or driving commercially?</label>
+          <select id="experience" name="experience">
+            <option value="">-- Select --</option>
+            <option value="Yes, many years">Yes, many years</option>
+            <option value="Yes, a little">Yes, a little</option>
+            <option value="No, but I am willing to learn">No, but I am willing to learn</option>
+            <option value="No">No</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="license">Do you have a valid driver's or rider's licence? <span class="req">*</span></label>
+          <select id="license" name="license" required>
+            <option value="">-- Select --</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+            <option value="In progress">In progress</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="payment_plan">Which payment arrangement do you prefer? <span class="req">*</span></label>
+          <select id="payment_plan" name="payment_plan" required>
+            <option value="">-- Select --</option>
+            <option value="Balance-and-Take (Ownership Plan)">Balance-and-Take (Ownership Plan)</option>
+            <option value="Daily or Weekly Payment (Non-Ownership Plan)">Daily or Weekly Payment (Non-Ownership Plan)</option>
+            <option value="I am not sure yet">I am not sure yet</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- SECTION C: PAYMENT PLAN -->
+      <fieldset class="form-fieldset">
+        <legend>C. Payment Plan</legend>
+
+        <div class="form-group">
+          <label for="down_payment">Are you able to pay the required down payment? <span class="req">*</span></label>
+          <select id="down_payment" name="down_payment" required>
+            <option value="">-- Select --</option>
+            <option value="Yes, I have the full amount">Yes, I have the full amount</option>
+            <option value="I have part of it">I have part of it</option>
+            <option value="No, I need to raise it">No, I need to raise it</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="weekly_repayment">How much can you repay weekly? (FCFA) <span class="req">*</span></label>
+          <input type="number" id="weekly_repayment" name="weekly_repayment" min="0" step="500" required placeholder="e.g. 15000">
+        </div>
+
+        <div class="form-group">
+          <label for="repayment_source">Where will your weekly repayment come from? <span class="req">*</span></label>
+          <textarea id="repayment_source" name="repayment_source" required placeholder="e.g. Daily earnings from bike riding, salary, other business"></textarea>
+        </div>
+      </fieldset>
+
+      <!-- SECTION D: COLLATERAL -->
+      <fieldset class="form-fieldset">
+        <legend>D. Collateral</legend>
+
+        <div class="form-group">
+          <label for="collateral_type">Type of Collateral Offered <span class="req">*</span></label>
+          <select id="collateral_type" name="collateral_type" required>
+            <option value="">-- Select --</option>
+            <option value="Landed property / house documents">Landed property / house documents</option>
+            <option value="Vehicle">Vehicle</option>
+            <option value="Business assets">Business assets</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="collateral_desc">Collateral Description <span class="req">*</span></label>
+          <textarea id="collateral_desc" name="collateral_desc" required placeholder="Describe the collateral in detail"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="collateral_value">Estimated Collateral Value (FCFA) <span class="req">*</span></label>
+          <input type="number" id="collateral_value" name="collateral_value" min="0" step="1000" required>
+        </div>
+      </fieldset>
+
+      <!-- SECTION E: GUARANTOR -->
+      <fieldset class="form-fieldset">
+        <legend>E. Guarantor</legend>
+
+        <div class="form-group">
+          <label for="guarantor_name">Guarantor Full Name <span class="req">*</span></label>
+          <input type="text" id="guarantor_name" name="guarantor_name" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guarantor_phone">Guarantor Phone Number <span class="req">*</span></label>
+            <input type="tel" id="guarantor_phone" name="guarantor_phone" required>
+          </div>
+          <div class="form-group">
+            <label for="guarantor_relationship">Relationship with Guarantor <span class="req">*</span></label>
+            <input type="text" id="guarantor_relationship" name="guarantor_relationship" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="guarantor_address">Guarantor Address</label>
+          <textarea id="guarantor_address" name="guarantor_address"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="guarantor_occupation">Guarantor Occupation</label>
+          <input type="text" id="guarantor_occupation" name="guarantor_occupation">
+        </div>
+      </fieldset>
+
+      <!-- SECTION F: ADDITIONAL -->
+      <fieldset class="form-fieldset">
+        <legend>F. Additional Information</legend>
+
+        <div class="form-group">
+          <label for="message">Anything else we should know?</label>
+          <textarea id="message" name="message"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="referral">How did you hear about Big M Trans?</label>
+          <select id="referral" name="referral">
+            <option value="">-- Select --</option>
+            <option value="Friend / Family">Friend / Family</option>
+            <option value="Facebook">Facebook</option>
+            <option value="WhatsApp">WhatsApp</option>
+            <option value="Google">Google</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- Mandatory acceptance checkbox -->
+      <div class="form-checkbox">
+        <input type="checkbox" id="accept_terms" name="accept_terms" value="Yes - Accepted" required>
+        <label for="accept_terms">
+          I confirm that I have read and understood the <strong>Terms and Payment Arrangements</strong> above, including the 10,000 FCFA non-refundable processing fee. I understand that payment of the processing fee does not guarantee approval.
+        </label>
+      </div>
+
+      <input type="hidden" name="_subject" value="New Big M Trans Application">
+
+      <button type="submit" class="btn btn-green" style="width:100%;padding:16px;font-size:16px;">Submit Application</button>
+
+      <p class="form-privacy">
+        Your information is used only to process your application and is not shared with third parties. We will respond primarily by email.
+      </p>
+
+      <div class="form-status" id="formStatus"></div>
+
+    </form>
+
+    <!-- ============================================ -->
+    <!-- ASK A QUESTION -->
+    <!-- ============================================ -->
+    <div class="ask-box" id="ask" style="margin-top:50px;">
+      <h3>Ask a Question</h3>
+      <p>If you have questions about our terms, the application process, or the payment arrangements before applying, send us a message on WhatsApp and one of our team will respond.</p>
+      <a class="btn btn-green" href="https://wa.me/237680146580?text=Hello%20Big%20M%20Trans%2C%20I%20would%20like%20to%20enquire%20about%20your%20motorcycle%20or%20taxi%20arrangements." target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    </div>
 
   </div>
 </section>
@@ -221,9 +691,9 @@ footer{background:#111;color:#ccc;padding:50px 20px 26px;font-size:14px;line-hei
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
-        <p><a href="tel:+237678639128">+237 678 639 128</a></p>
+        <p><a href="tel:+237680146580">+237 680 146 580</a></p>
         <p><a href="mailto:bigmbusinessgroup@gmail.com">bigmbusinessgroup@gmail.com</a></p>
-        <p><a href="https://wa.me/237678639128" target="_blank" rel="noopener">WhatsApp</a></p>
+        <p><a href="https://wa.me/237680146580" target="_blank" rel="noopener">WhatsApp</a></p>
         <p><a href="https://www.facebook.com/share/19NaxcANbS/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a></p>
       </div>
     </div>
@@ -244,6 +714,45 @@ function toggleMenu(){
 function closeMenu(){
   document.getElementById("mobileMenu").classList.remove("open");
 }
+
+document.getElementById("transForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var form = this;
+  var status = document.getElementById("formStatus");
+  var btn = form.querySelector("button[type='submit']");
+  var originalText = btn.innerText;
+
+  btn.disabled = true;
+  btn.innerText = "Submitting…";
+  status.className = "form-status";
+  status.innerText = "";
+
+  fetch(form.action, {
+    method: "POST",
+    body: new FormData(form),
+    headers: { "Accept": "application/json" }
+  })
+  .then(function(response){
+    if (response.ok) {
+      status.className = "form-status success";
+      status.innerText = "Thank you — your Big M Trans application has been received. We will review it and respond to you primarily by email.";
+      form.reset();
+      window.scrollTo({top: document.getElementById("apply").offsetTop, behavior: "smooth"});
+    } else {
+      return response.json().then(function(data){
+        throw new Error(data.errors ? data.errors.map(function(e){return e.message;}).join(", ") : "Submission failed.");
+      });
+    }
+  })
+  .catch(function(error){
+    status.className = "form-status error";
+    status.innerText = "Sorry, something went wrong: " + error.message + " Please try again or contact us on WhatsApp.";
+  })
+  .finally(function(){
+    btn.disabled = false;
+    btn.innerText = originalText;
+  });
+});
 </script>
 
 </body>
